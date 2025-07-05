@@ -36,7 +36,7 @@ The goal of this firmware is to constantly push the bounds of what is possible w
 |(Some) Rolling Code Support|&#10033;<sup>1</sup>|&#10003;|&#10003;|&#10003;|
 |FindMy Flipper|&#10033;<sup>2</sup>|&#10003;|&#10003;|&#10003;|
 |BLE Spam|&#10007;|&#10003;|&#10003;|&#10003;|
-|Bad Keyboard<br>(Extra Options)|&#10007;|&#10003;<sup>3</sup>|&#10003;<sup>2</sup>|&#10003;|
+|Bad Keyboard<br>(Extra Options)|&#10007;|&#10003;<sup>3</sup>|&#10003;<sup>3</sup>|&#10003;|
 |Subdriving<br>(Saving coordinates for subghz)|&#10007;|&#10003;|&#10007;|&#10003;|
 |Full Customization<br>(Layouts, Menus, Keybinds, etc.)|&#10007;|&#10007;|&#10007;|&#10003;|
 |Management App<br>(For easy configuration)|&#10007;|&#10033;<sup>4</sup>|&#10007;|&#10003;|
