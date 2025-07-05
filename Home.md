@@ -37,10 +37,11 @@ The goal of this firmware is to constantly push the bounds of what is possible w
 |FindMy Flipper|&#10033;<sup>2</sup>|&#10003;|&#10003;|&#10003;|
 |BLE Spam|&#10007;|&#10003;|&#10003;|&#10003;|
 |Bad Keyboard<br>(Extra Options)|&#10007;|&#10003;<sup>3</sup>|&#10003;<sup>3</sup>|&#10003;|
+|NFC Type 4<br>(NDEF on NTAG4xx/DESFire)|&#10007;|&#10007;|&#10003;|&#10003;|
 |Subdriving<br>(Saving coordinates for subghz)|&#10007;|&#10003;|&#10007;|&#10003;|
 |Full Customization<br>(Layouts, Menus, Keybinds, etc.)|&#10007;|&#10007;|&#10007;|&#10003;|
 |Management App<br>(For easy configuration)|&#10007;|&#10033;<sup>4</sup>|&#10007;|&#10003;|
-|Enhanced RGB Backlight modes<br>(Full customization & Rainbow mode)|&#10007;|&#10003;|&#10007;|&#10003;|
+|Enhanced RGB Backlight modes<br>(Full customization & Rainbow mode)|&#10007;|&#10003;|&#10003;|&#10003;|
 |Spoofing<br>(Name, Mac, Serial)|&#10007;|&#10003;|&#10003;|&#10003;|
 |Improved Security<br>(Lock on Boot, reset on false pins, etc.)|&#10007;|&#10007;|&#10007;|&#10003;|
 |Asset Packs|&#10007;|&#10033;<sup>5</sup>|&#10007;|&#10003;|
@@ -55,7 +56,7 @@ The goal of this firmware is to constantly push the bounds of what is possible w
 
 <sup>2: Official Firmware can use FindMy Flipper by installing the app from the App Catalog, but it will not automatically enable at startup. Custom Firmwares can enable it automatically every time Flipper turns on, so it is always being tracked while turned on.</sup>
 
-<sup>3: These Firmwares include Bad KB as an additional external app, found in Apps > Tools > Bad KB, instead of replacing the default Bad USB app with Bad KB.</sup>
+<sup>3: These Firmwares include the extra Bad KB configuration options in the Bad USB app since they were proposed to OFW in PR 4136. Technically not Bad KB, but the functionality is there.</sup>
 
 <sup>4: Partional functionality, less options in the "CFW Settings" management app.</sup>
 
