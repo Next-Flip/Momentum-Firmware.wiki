@@ -12,6 +12,7 @@
 - [Stuck in "infinite loop" after updating?](#stuck-in-infinite-loop-after-updating)
 - [The Flipper mobile app does not connect?](#the-flipper-mobile-app-does-not-connect)
 - [Sub-GHz says "Transmission is blocked"?](#sub-ghz-says-transmission-is-blocked)
+- [I forgot my PIN, how do I reset it?](#i-forgot-my-pin-how-do-i-reset-it)
 
 ## [What can I do with my Flipper? Ideas?](#what-can-i-do-with-my-flipper-ideas)
 
@@ -92,6 +93,11 @@ This error has multiple variations, and you should look closely at which error m
     This error indicates that the frequency is not supported at all by the Flipper Zero hardware itself. In this case, you cannot bypass it, as it is a hardware limitation.
 
 More info for all these possible errors and what to do can be found in the [SubGHzBypass&Extend documentaton](https://github.com/Next-Flip/Momentum-Firmware/blob/dev/documentation/SubGHzBypass%26Extend.md).
+
+## [I forgot my PIN, how do I reset it?](#i-forgot-my-pin-how-do-i-reset-it)
+
+1. Hold `UP` + `BACK` together for 30 seconds
+2. Once your Flipper's screen says `PIN and Factory Reset`, follow the instructions on the screen!
 
 ---
 

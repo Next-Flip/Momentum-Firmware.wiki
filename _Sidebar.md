@@ -41,6 +41,7 @@
 - [Stuck in "infinite loop" after updating?](Frequently-Asked-Questions#Stuck-in-infinite-loop-after-updating)
 - [The Flipper mobile app does not connect?](Frequently-Asked-Questions#the-flipper-mobile-app-does-not-connect)
 - [Sub-GHz says "Transmission is blocked"?](Frequently-Asked-Questions#sub-ghz-says-transmission-is-blocked)
+- [I forgot my PIN, how do I reset it?](Frequently-Asked-Questions#i-forgot-my-pin-how-do-i-reset-it)
 
 </details>
 
@@ -69,6 +70,10 @@
   - [File Browser](File-Browser)
     - [Display Options](File-Browser#Display-Options)
     - [Favorite Timeout](File-Browser#Favorite-Timeout)
+  - [General](General)
+    - [Text Scroll](General#Text-Scroll)
+    - [Clock Midnight Format](General#Clock-Midnight-Format)
+    - [Popup Overlay](General#Popup-Overlay)
 - [Protocols](Protocols)
   - [SubGHz](SubGHz)
     - [SubGHz Freqs](SubGHz#SubGHz-Freqs)
