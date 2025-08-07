@@ -5,7 +5,7 @@
 This is a comprehensive and explanatory guide to the features and settings specific to Momentum. Settings that are present in [OFW](https://github.com/flipperdevices/flipperzero-firmware) and remain *mostly* the same may not be mentioned here. Refer to the [Comparison table](#compare-to-other-firmware) for a detailed list of features and their individual pages.
 
 > [!WARNING]
-> This wiki is still under construction and some pages may be missing or incomplete!
+> The wiki on the [momentum-fw.dev](https://momentum-fw.dev) website is officially online and will be the priority from now on. This wiki will stay up for now but may not be updated right away for any new info, so we would prefer you to use the wiki on the site for the most up-to-date information.
 
 ### Quick Links
 
